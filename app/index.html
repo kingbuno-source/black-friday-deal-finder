@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHound — Black Friday 2026 deals, checked</title>
+<meta name="description" content="23 real Black Friday and Cyber Monday deals from Amazon, Best Buy, Walmart and Target, each checked live on 27–28 November 2026, with an honest is-it-really-a-deal signal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <h1>DealHound <span>· Black Friday 2026</span></h1>
+  <p class="tagline">Every deal checked live. Nothing invented. Prices from Nov 27–28, 2026.</p>
+  <ul class="stats">
+    <li><b id="stat-deals">–</b><span>deals checked</span></li>
+    <li><b id="stat-stores">–</b><span>stores</span></li>
+    <li><b id="stat-biggest">–</b><span>biggest single saving</span></li>
+    <li><b id="stat-avg">–</b><span>average discount</span></li>
+  </ul>
+</header>
+
+<main>
+  <section class="controls" aria-label="Find a deal">
+    <label>Search
+      <input id="search" type="search" placeholder="Try “airpods”, “TV”, “gaming”…">
+    </label>
+    <div class="chips" id="store-chips" aria-label="Store"></div>
+    <label>Category
+      <select id="category">
+        <option value="All">All categories</option>
+      </select>
+    </label>
+    <label>Deal signal
+      <select id="signal">
+        <option value="All">Any signal</option>
+        <option value="new-low">New low</option>
+        <option value="strong">Strong price</option>
+        <option value="routine">Routine sale</option>
+      </select>
+    </label>
+    <label>Sort by
+      <select id="sort">
+        <option value="discount">Biggest discount</option>
+        <option value="saving">Biggest saving</option>
+        <option value="price">Lowest price</option>
+      </select>
+    </label>
+  </section>
+
+  <p class="count-line" id="count-line">Loading deals…</p>
+  <section class="deal-grid" id="deal-grid" aria-live="polite"></section>
+
+  <section class="compare" id="compare">
+    <h2>Same product, several stores</h2>
+    <p>Apple AirPods Pro 3 at all four stores, and the PlayStation DualSense at two. The cheapest one is marked. Prices checked Nov 28, 2026.</p>
+    <div id="compare-box"></div>
+  </section>
+
+  <footer class="site-footer">
+    <h2>How these deals were checked</h2>
+    <p>Each price was read at the named store’s own page, or in a deals roundup that names the store, on 27–28 November 2026 — after the Black Friday sales opened. Every card shows when its price was checked and where it was read, and the discount shown is worked out from the two prices. A “New low” means the lowest price we could find for that product; a “Strong price” is a deep cut worth acting on; a “Routine sale” is a real discount, just a small one. Prices change fast on Black Friday — check the store page before you buy. DealHound is not affiliated with Amazon, Best Buy, Walmart or Target.</p>
+  </footer>
+</main>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
